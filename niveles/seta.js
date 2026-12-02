@@ -6,7 +6,7 @@
  */
 Juego.registrarNivel({
   nombre: "La seta",
-  tema: { jugadora: "#B455E0" },
+  tema: { jugadora: "#1DB954" },
   mapa: [
     "..........................................",
     "..........................................",
