@@ -12,7 +12,7 @@ Juego.registrarNivel({
     tierra: "#5C3D24",
     hierba: "#3F8F3A",
     madera: "#A9744A",
-    jugadora: "#FF5A5F",
+    jugadora: "#1DB954",
   },
   mapa: [
     "............................................................",
