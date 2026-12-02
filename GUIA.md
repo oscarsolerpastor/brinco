@@ -37,6 +37,7 @@ Cada letra del mapa es una casilla de 32 × 32 píxeles. La jugadora salta unas
 | `C` | Bandera de control: si te caes, vuelves aquí |
 | `G` | Meta |
 | `T` | Trampolín (mecánica de ejemplo) |
+| `M` | Seta gigante: creces un 50 % durante 8 segundos |
 | `.` | Aire |
 
 ## Una mecánica nueva (una letra nueva)
