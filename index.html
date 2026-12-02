@@ -20,9 +20,10 @@
       <section id="pantalla-titulo" class="pantalla">
         <h1>Brinco</h1>
         <p class="lema">El plataformas que ha construido toda la clase</p>
-        <p class="niveles">Niveles: <span id="lista-niveles"></span></p>
+        <span id="lista-niveles" hidden></span>
         <button type="button" id="boton-empezar">Jugar</button>
-        <p class="ayuda">← → o A D para moverte · Espacio para saltar · R para reintentar · Esc para pausar</p>
+        <div id="selector-niveles" class="selector" role="group" aria-label="Elegir nivel"></div>
+        <p class="ayuda">← → o A D para moverte · Espacio para saltar · R para reintentar · Esc para pausar · 1, 2, 3… para elegir nivel</p>
       </section>
 
       <section id="pantalla-pausa" class="pantalla" hidden>
@@ -56,6 +57,9 @@
     <script src="niveles/tutorial.js"></script>
     <script src="niveles/estrella.js"></script>
     <script src="niveles/bosque.js"></script>
+
+    <!-- 4. Interfaz: el selector de nivel (tiene que ir después de los niveles) -->
+    <script src="interfaz/selector.js"></script>
 
     <script>
       Juego.arrancar();

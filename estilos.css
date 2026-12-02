@@ -107,3 +107,35 @@ button:active {
   transform: translateY(4px);
   box-shadow: 0 2px 0 #b8323a;
 }
+
+.selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 760px;
+}
+
+.boton-nivel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  padding: 8px 20px 8px 10px;
+  background: #3b2f5b;
+  box-shadow: 0 4px 0 #1b1f3b;
+}
+
+.boton-nivel b {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffd23f;
+  color: #1b1f3b;
+}
+
+.boton-nivel:active {
+  box-shadow: 0 1px 0 #1b1f3b;
+}
